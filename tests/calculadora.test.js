@@ -42,5 +42,4 @@ describe('Pruebas para la Calculadora', () => {
     expect(dividir(10, -5)).toBe(-2);
     expect(dividir(1, 0.1)).toBe(10);
   });
-
 });
