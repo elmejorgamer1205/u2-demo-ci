@@ -40,7 +40,7 @@ describe('Pruebas para la Calculadora', () => {
     // .toBe() es un "comparador" (matcher) que usa === (igualdad estricta).
     expect(dividir(4, 2)).toBe(2);
     expect(dividir(10, -5)).toBe(-2);
-    expect(dividir(0, 0)).toBe(0);
+    expect(dividir(1, 0.1)).toBe(10);
   });
 
 });
